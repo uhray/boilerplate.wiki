@@ -20,7 +20,7 @@ You can also view [here](http://docs.ractivejs.org/latest/plugins) for the lates
 ## Extensions
 
   * [Validator](https://github.com/uhray/ractive-extensions-validator) by Uhray
-    * Ractive extension for form validation.
+    * Ractive extension for form validation
   * [Crud](https://github.com/uhray/ractive-extensions-crud) by Uhray
     * Easy-to-use [crud](https://github.com/uhray/crud) integration
 
