@@ -7,6 +7,8 @@ Below are a list of the various Ractive plugins we built/use. You can see more [
 * [extensions](#extensions)
 * [transitions](#transitions)
 
+You can also view [here](http://docs.ractivejs.org/latest/plugins) for the latest published ones by the ractive team.
+
 ## Adaptors
 
 ## Components
