@@ -15,6 +15,9 @@ You can also view [here](http://docs.ractivejs.org/latest/plugins) for the lates
 
 ## Decorators
 
+  * [Pikaday](https://github.com/rthomps7/ractive-decorators-pikaday) by Uhray
+    * Ractive decorator for [Pikaday](https://github.com/dbushell/Pikaday)
+
 ## Events
 
 ## Extensions
