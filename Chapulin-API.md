@@ -54,6 +54,8 @@ For this whole thing to work, we need to create api routes on our server that mi
 
 > The `tools.chapulinAPI` function will make sure the user is logged in. If not, it will respond with an error.
 
+You can see a sample of me using this [here](https://github.com/oak-financial/dashboard/blob/connectapi/app/frontend/pages/manageUsers/main.js#L23).
+
 ## How to tell if user is logged in
 
 I know you were working on the two different shells yesterday (logged in, logged out). I put some notes [here](https://github.com/oak-financial/dashboard/blob/connectapi/server.js#L52) to explain how it would be done now.
