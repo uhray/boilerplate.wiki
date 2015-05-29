@@ -14,7 +14,7 @@ Crud will need to be configured correctly to work with their API. It's usually d
 
 Crud's configuration documentation is [here](https://github.com/uhray/crud#configure). You'll probably need to configure each option there. My guess is something link this:
 
-```json
+```js
 crud.configure({
   base: 'api.oakfinancialcorp.com',
   // idGetter: IGNORE THIS ... it won't work with their API and we don't really use this functionality anyway
