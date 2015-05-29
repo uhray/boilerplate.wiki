@@ -34,11 +34,13 @@ So the only way we know if there is an error is if the error array is non empty.
 
 This way, you'd get this:
 
+```js
 crud('/customers').read(function(e, d) {
   // e is null or the array of errors
   // d is the full response from their api
   // d.Customers is an array of customers.
 })
+```
 
 ## Logging in
 
